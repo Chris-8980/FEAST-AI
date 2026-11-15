@@ -2,7 +2,7 @@ pandas
 numpy
 matplotlib
 seaborn
-scikit-learn==1.5.1
+scikit-learn==1.6.1
 torch
 streamlit
 joblib==1.4.2
